@@ -1,0 +1,149 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-roboto), 'Roboto', system-ui, sans-serif;
+  --font-mono: var(--font-roboto-mono), 'Roboto Mono', ui-monospace, monospace;
+
+  --color-signal-foreground: var(--signal-foreground);
+  --color-signal-ink: var(--signal-ink);
+  --color-bear: var(--bear);
+  --color-bull: var(--bull);
+  --color-warn: var(--warn);
+  --color-bar: var(--bar);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+}
+
+:root {
+  color-scheme: dark;
+  /* Myfxbook-style deep navy */
+  --background: #0e1621;
+  --bar: #142133;
+  --foreground: #e7edf5;
+  --card: #172335;
+  --card-foreground: #e7edf5;
+  --popover: #1b2a3f;
+  --popover-foreground: #e7edf5;
+  --primary: #3d8bfd;
+  --primary-foreground: #0e1621;
+  --secondary: #213149;
+  --secondary-foreground: #e7edf5;
+  --muted: #1d2b40;
+  --muted-foreground: #8a9bb2;
+  --accent: #213149;
+  --accent-foreground: #e7edf5;
+  --destructive: #ef4b4b;
+  --bear: #ef4b4b;
+  --bull: #2ec27e;
+  --warn: #f59f2a;
+  --border: #24354d;
+  --input: #2a3d57;
+  --ring: #3d8bfd;
+  --signal-foreground: #ffffff;
+  --signal-ink: #0e1621;
+  --radius: 0.625rem;
+}
+
+[data-theme='obsidian'] {
+  color-scheme: dark;
+  --background: #0b0b0d;
+  --bar: #141417;
+  --foreground: #ececef;
+  --card: #151518;
+  --card-foreground: #ececef;
+  --popover: #1b1b1f;
+  --popover-foreground: #ececef;
+  --primary: #e0b84f;
+  --primary-foreground: #0b0b0d;
+  --secondary: #222227;
+  --secondary-foreground: #ececef;
+  --muted: #1c1c20;
+  --muted-foreground: #8e8e96;
+  --accent: #222227;
+  --accent-foreground: #ececef;
+  --border: #26262b;
+  --input: #2e2e34;
+  --ring: #e0b84f;
+}
+
+[data-theme='emerald'] {
+  color-scheme: dark;
+  --background: #061a14;
+  --bar: #0c2c23;
+  --foreground: #e9f2ec;
+  --card: #0b261e;
+  --card-foreground: #e9f2ec;
+  --popover: #0f3127;
+  --popover-foreground: #e9f2ec;
+  --primary: #d4af37;
+  --primary-foreground: #061a14;
+  --secondary: #13392e;
+  --secondary-foreground: #e9f2ec;
+  --muted: #10332a;
+  --muted-foreground: #8fb0a2;
+  --accent: #13392e;
+  --accent-foreground: #e9f2ec;
+  --bull: #3fd28a;
+  --border: #174034;
+  --input: #1c4a3c;
+  --ring: #d4af37;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --background: #f4f6f9;
+  --bar: #ffffff;
+  --foreground: #111827;
+  --card: #ffffff;
+  --card-foreground: #111827;
+  --popover: #ffffff;
+  --popover-foreground: #111827;
+  --primary: #1f5fd1;
+  --primary-foreground: #ffffff;
+  --secondary: #eaeef4;
+  --secondary-foreground: #111827;
+  --muted: #e7ebf1;
+  --muted-foreground: #586274;
+  --accent: #eaeef4;
+  --accent-foreground: #111827;
+  --destructive: #cf3030;
+  --bear: #cf3030;
+  --bull: #128a54;
+  --warn: #b86e00;
+  --border: #dbe1e9;
+  --input: #cfd6e0;
+  --ring: #1f5fd1;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
